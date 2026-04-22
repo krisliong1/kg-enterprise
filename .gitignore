@@ -1,0 +1,54 @@
+# ========================================
+# K&G Enterprise · .gitignore
+# ========================================
+
+# --- Credentials & secrets (HARD BLOCK) ---
+*.env
+*.env.*
+!*.env.example
+credentials.*
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+*_token.txt
+*_secret.txt
+*apikey*
+*api_key*
+*.oauth
+
+# --- OpenClaw / internal agent configs (go to private-config) ---
+SOUL.md
+IDENTITY.md
+USER.md
+BOOTSTRAP.md
+HEARTBEAT.md
+TOOLS.md
+MEMORY.md
+AGENTS.md
+heartbeat.log
+*.heartbeat.log
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# --- Temp / editor ---
+*.tmp
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# --- OS ---
+Thumbs.db
+desktop.ini
+
+# --- Backup/archive markers ---
+*.archived-*/
+*_OLD_backup_*
+.audit_workspace/
